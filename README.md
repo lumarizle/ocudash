@@ -46,7 +46,7 @@ OcuDash does not root the headset for you.
 3. Run this with the name of the file you downloaded:
 
    ```
-   adb install -r OcuDash-0.5.0-standalone.apk
+   adb install -r OcuDash-0.5.1-standalone.apk
    ```
 
 **On the headset**
